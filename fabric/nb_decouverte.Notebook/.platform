@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "nb_decouverte"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "92c56e26-079b-b508-48c4-3be25e162100"
+  }
+}
